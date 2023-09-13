@@ -4,7 +4,8 @@ Welcome to the sco wiki!
 `> end`
 
 ***
-```def can_build(env, platform):
+```python
+def can_build(env, platform):
     return True
 
 
