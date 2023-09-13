@@ -69,4 +69,10 @@ def get_doc_path():
     return "doc_classes"
 
 ***
-gwgafasfa
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
