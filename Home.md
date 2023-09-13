@@ -1,4 +1,4 @@
 Welcome to the sco wiki!
-`begin
-> start;
-> end`
+`begin`
+`> start;`
+`> end`
